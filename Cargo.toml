@@ -13,7 +13,7 @@ edition = "2021"
 
 [dependencies]
 approx = "0.4"
-cgmath = "0.18"
+cgmath = { package = "cgmath-next", version = "0.18.1" }
 mint = { optional = true, version = "0.5" }
 
 [features]
